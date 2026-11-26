@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Student Registration Form</h1>
+    <form action="#" method="post">
+      <label for="fullname">Full Name</label>
+      <input type="text" id="fullname" name="fullname" placeholder="e.g. Ade Johnson Bello" required>
+
+      <label for="matric">Matriculation Number</label>
+      <input type="text" id="matric" name="matric" placeholder="e.g. CSC/2022/001" required>
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="phone" placeholder="08012345678" pattern="[0-9]{11}" title="Enter an 11-digit phone number" required>
+
+      <label>Gender</label>
+      <div class="radio-group">
+        <label><input type="radio" name="gender" value="Male" required> Male</label>
+        <label><input type="radio" name="gender" value="Female"> Female</label>
+      </div>
+
+      <label for="department">Department</label>
+      <select id="department" name="department" required>
+        <option value="">-- Select department --</option>
+        <option>Computer Science</option>
+        <option>Software Engineering</option>
+        <option>Information Technology</option>
+        <option>Cyber Security</option>
+      </select>
+
+      <label for="dob">Date of Birth</label>
+      <input type="date" id="dob" name="dob" required>
+
+      <button type="submit">Register</button>
+      <button type="reset" style="background:#777">Clear</button>
+    </form>
+  </div>
+</body>
+</html>

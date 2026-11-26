@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Score Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Student Score Calculator</h1>
+    <form action="result.php" method="post">
+      <label for="name">Student Name</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="score1">Score 1 (0 - 100)</label>
+      <input type="number" id="score1" name="score1" min="0" max="100" step="any" required>
+
+      <label for="score2">Score 2 (0 - 100)</label>
+      <input type="number" id="score2" name="score2" min="0" max="100" step="any" required>
+
+      <label for="score3">Score 3 (0 - 100)</label>
+      <input type="number" id="score3" name="score3" min="0" max="100" step="any" required>
+
+      <button type="submit">Calculate</button>
+    </form>
+  </div>
+</body>
+</html>
